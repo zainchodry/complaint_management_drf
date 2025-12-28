@@ -1,0 +1,23 @@
+# Python-related
+*.pyc
+__pycache__/
+
+# Django-related
+*.sqlite3
+
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
